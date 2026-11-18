@@ -154,6 +154,7 @@ public class General_App_Configuration_Flow {
         Assert.assertTrue(generalPage.VerifySimilarityScoreHint());
 
         generalPage.toggleConfiguration("Display First Name and Last Name");
+
         Assert.assertTrue(generalPage.VerifySimilarityScoreHint());
     }
 
