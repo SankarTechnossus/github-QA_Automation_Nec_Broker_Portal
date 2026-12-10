@@ -13,6 +13,7 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import pages.DashboardPage;
+import pages.Data_retention.Manual_Execution_page;
 import pages.GeneralPage;
 import pages.LoginPage;
 import pages.application.SearchQuestionsPage;
@@ -33,6 +34,7 @@ public class Delete_audit_data_delete_probe_images {
     DashboardPage dashboardPage;
     GeneralPage generalPage;
     SearchQuestionsPage searchQuestionspage;
+    Manual_Execution_page manualexecutionpage;
 
     @BeforeMethod
     public void setupBrowser() {
@@ -64,6 +66,7 @@ public class Delete_audit_data_delete_probe_images {
         dashboardPage = new DashboardPage(driver);
         generalPage = new GeneralPage(driver);
         searchQuestionspage = new SearchQuestionsPage(driver);
+        manualexecutionpage = new Manual_Execution_page(driver);
 
     }
 

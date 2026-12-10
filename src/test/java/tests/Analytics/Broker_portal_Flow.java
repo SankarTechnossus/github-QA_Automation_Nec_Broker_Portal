@@ -15,6 +15,7 @@ import org.testng.annotations.Test;
 import pages.DashboardPage;
 import pages.GeneralPage;
 import pages.LoginPage;
+import pages.analytics.BrokerPortalPage;
 import pages.application.SearchQuestionsPage;
 import utils.BrowserUtility;
 import utils.DriverManager;
@@ -33,6 +34,7 @@ public class Broker_portal_Flow {
     DashboardPage dashboardPage;
     GeneralPage generalPage;
     SearchQuestionsPage searchQuestionspage;
+    BrokerPortalPage brokerpage;
 
     @BeforeMethod
     public void setupBrowser() {
@@ -64,7 +66,7 @@ public class Broker_portal_Flow {
         dashboardPage = new DashboardPage(driver);
         generalPage = new GeneralPage(driver);
         searchQuestionspage = new SearchQuestionsPage(driver);
-
+        brokerpage = new BrokerPortalPage(driver);
     }
 
     @Test(description = "Broker_portal_Flow")

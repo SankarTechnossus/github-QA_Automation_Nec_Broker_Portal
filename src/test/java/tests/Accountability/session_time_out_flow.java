@@ -15,6 +15,7 @@ import org.testng.annotations.Test;
 import pages.DashboardPage;
 import pages.GeneralPage;
 import pages.LoginPage;
+import pages.accountability.SessionTimeoutPage;
 import pages.application.SearchQuestionsPage;
 import utils.BrowserUtility;
 import utils.DriverManager;
@@ -33,6 +34,7 @@ public class session_time_out_flow  {
     DashboardPage dashboardPage;
     GeneralPage generalPage;
     SearchQuestionsPage searchQuestionspage;
+    SessionTimeoutPage sessiontimeout;
 
     @BeforeMethod
     public void setupBrowser() {
@@ -64,7 +66,7 @@ public class session_time_out_flow  {
         dashboardPage = new DashboardPage(driver);
         generalPage = new GeneralPage(driver);
         searchQuestionspage = new SearchQuestionsPage(driver);
-
+        sessiontimeout = new SessionTimeoutPage(driver);
     }
 
     @Test(description = "session_time_out_flow ")

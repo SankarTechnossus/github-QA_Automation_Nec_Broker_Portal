@@ -15,6 +15,7 @@ import org.testng.annotations.Test;
 import pages.DashboardPage;
 import pages.GeneralPage;
 import pages.LoginPage;
+import pages.accountability.ReasonForProcessingPage;
 import pages.application.SearchQuestionsPage;
 import utils.BrowserUtility;
 import utils.DriverManager;
@@ -33,6 +34,7 @@ public class Reason_for_processing_flow  {
     DashboardPage dashboardPage;
     GeneralPage generalPage;
     SearchQuestionsPage searchQuestionspage;
+    ReasonForProcessingPage resonforprocessing;
 
     @BeforeMethod
     public void setupBrowser() {
@@ -64,7 +66,7 @@ public class Reason_for_processing_flow  {
         dashboardPage = new DashboardPage(driver);
         generalPage = new GeneralPage(driver);
         searchQuestionspage = new SearchQuestionsPage(driver);
-
+        resonforprocessing = new ReasonForProcessingPage(driver);
     }
 
     @Test(description = "Reason_for_processing_flow ")

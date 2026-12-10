@@ -15,6 +15,7 @@ import org.testng.annotations.Test;
 import pages.DashboardPage;
 import pages.GeneralPage;
 import pages.LoginPage;
+import pages.analytics.LicenseManagerPage;
 import pages.application.SearchQuestionsPage;
 import utils.BrowserUtility;
 import utils.DriverManager;
@@ -33,6 +34,7 @@ public class Licence_manager_Flow {
     DashboardPage dashboardPage;
     GeneralPage generalPage;
     SearchQuestionsPage searchQuestionspage;
+    LicenseManagerPage licencemanagerpage;
 
     @BeforeMethod
     public void setupBrowser() {
@@ -64,7 +66,7 @@ public class Licence_manager_Flow {
         dashboardPage = new DashboardPage(driver);
         generalPage = new GeneralPage(driver);
         searchQuestionspage = new SearchQuestionsPage(driver);
-
+        licencemanagerpage = new LicenseManagerPage(driver);
     }
 
     @Test(description = "Licence_manager_Flow")

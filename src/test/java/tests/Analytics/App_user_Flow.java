@@ -15,6 +15,7 @@ import org.testng.annotations.Test;
 import pages.DashboardPage;
 import pages.GeneralPage;
 import pages.LoginPage;
+import pages.analytics.AppUserPage;
 import pages.application.SearchQuestionsPage;
 import utils.BrowserUtility;
 import utils.DriverManager;
@@ -33,6 +34,7 @@ public class App_user_Flow {
     DashboardPage dashboardPage;
     GeneralPage generalPage;
     SearchQuestionsPage searchQuestionspage;
+    AppUserPage appuserpage;
 
     @BeforeMethod
     public void setupBrowser() {
@@ -64,6 +66,7 @@ public class App_user_Flow {
         dashboardPage = new DashboardPage(driver);
         generalPage = new GeneralPage(driver);
         searchQuestionspage = new SearchQuestionsPage(driver);
+        appuserpage = new AppUserPage(driver);
 
     }
 

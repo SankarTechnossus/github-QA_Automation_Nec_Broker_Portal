@@ -13,6 +13,7 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import pages.DashboardPage;
+import pages.accountability.DeclarationTextPage;
 import pages.GeneralPage;
 import pages.LoginPage;
 import pages.application.SearchQuestionsPage;
@@ -33,7 +34,7 @@ public class Declaration_Text_Flow {
     DashboardPage dashboardPage;
     GeneralPage generalPage;
     SearchQuestionsPage searchQuestionspage;
-
+    DeclarationTextPage declaritionTextPage;
     @BeforeMethod
     public void setupBrowser() {
 
@@ -64,6 +65,7 @@ public class Declaration_Text_Flow {
         dashboardPage = new DashboardPage(driver);
         generalPage = new GeneralPage(driver);
         searchQuestionspage = new SearchQuestionsPage(driver);
+        declaritionTextPage = new DeclarationTextPage(driver);
 
     }
 
