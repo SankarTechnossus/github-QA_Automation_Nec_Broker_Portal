@@ -92,6 +92,27 @@ public class session_time_out_flow  {
         Assert.assertTrue(generalPage.VerifyReasonsDescription());
         ExtentReportListener.getExtentTest().info("Clicked on Sign In button.");
 
+        sessiontimeout.clickSessionTimeout();
+        ExtentReportListener.getExtentTest().info("1. Clicked on Session Timeout.");
+
+        sessiontimeout.clickEdit();
+        ExtentReportListener.getExtentTest().info("2. Clicked Edit.");
+
+        sessiontimeout.selectTime("1", "10", "30");
+        ExtentReportListener.getExtentTest().info("3. Selected hh=1, mm=10, ss=30.");
+
+        sessiontimeout.clickCancel();
+        ExtentReportListener.getExtentTest().info("4. Clicked Cancel.");
+
+        sessiontimeout.clickEdit();
+        ExtentReportListener.getExtentTest().info("5. Clicked Edit again.");
+
+        sessiontimeout.selectTime("3", "15", "20");
+        ExtentReportListener.getExtentTest().info("6. Selected hh=3, mm=15, ss=20.");
+
+        sessiontimeout.clickSave();
+        ExtentReportListener.getExtentTest().pass("7. Clicked Save. Test passed.");
+
 
 
 
