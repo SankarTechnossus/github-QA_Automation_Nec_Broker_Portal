@@ -5,7 +5,7 @@
 
 <classes>
 
-    <class name="tests.General_App_Configuration_Flow"/>
+    <class name="tests.Application.General_App_Configuration_Flow"/>
 
 </classes>
 

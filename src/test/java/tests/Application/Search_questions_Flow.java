@@ -1,4 +1,4 @@
-package tests;
+package tests.Application;
 
 import base.BasePage;
 import io.github.bonigarcia.wdm.WebDriverManager;
@@ -16,7 +16,6 @@ import pages.DashboardPage;
 import pages.GeneralPage;
 import pages.LoginPage;
 import pages.application.SearchQuestionsPage;
-import utils.BrowserUtility;
 import utils.DriverManager;
 import utils.JsonDataReader;
 import java.time.Duration;
