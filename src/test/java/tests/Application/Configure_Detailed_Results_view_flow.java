@@ -94,30 +94,29 @@ public class Configure_Detailed_Results_view_flow {
         Assert.assertTrue(generalPage.VerifyReasonsDescription());
         ExtentReportListener.getExtentTest().info("Clicked on Sign In button.");
 
-        //  Click on Configure Detailed Result View
         configurepage.clickConfigureDetailedResultView();
+        ExtentReportListener.getExtentTest().info("1. Clicked on Configure Detailed Result View.");
 
-        // . Click on Search Filter
         configurepage.clickSearchFilter();
+        ExtentReportListener.getExtentTest().info("2. Clicked on Search Filter.");
 
-        // . Type "test"
         configurepage.enterSearchText("test");
+        ExtentReportListener.getExtentTest().info("3. Typed 'test' in Search Filter.");
 
-        // . Remove "test"
         configurepage.clearSearchText();
+        ExtentReportListener.getExtentTest().info("4. Removed 'test' from Search Filter.");
 
-        // . Click on Rows per page dropdown
         configurepage.clickRowsPerPageDropdown();
+        ExtentReportListener.getExtentTest().info("5. Clicked on Rows per page dropdown.");
 
-        // . Click on right side arrow
         configurepage.clickRightSideArrow();
+        ExtentReportListener.getExtentTest().info("6. Clicked on right side arrow.");
 
-        // . Type "candidate"
         configurepage.enterSearchText("candidate");
+        ExtentReportListener.getExtentTest().info("7. Typed 'candidate' in Search Filter.");
 
         configurepage.clickTransformersSort();
-
-
+        ExtentReportListener.getExtentTest().pass("8. Clicked on Transformers sort. Test passed.");
 
 
 
