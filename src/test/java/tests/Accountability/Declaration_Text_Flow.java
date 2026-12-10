@@ -93,7 +93,29 @@ public class Declaration_Text_Flow {
         Assert.assertTrue(generalPage.VerifyReasonsDescription());
         ExtentReportListener.getExtentTest().info("Clicked on Sign In button.");
 
+        declaritionTextPage.clickDeclarationText();
+        ExtentReportListener.getExtentTest().info("1. Clicked on Declaration Text.");
 
+        declaritionTextPage.disableDeclaration();
+        ExtentReportListener.getExtentTest().info("2. Disabled the Enabled checkbox.");
+
+        declaritionTextPage.enableDeclaration();
+        ExtentReportListener.getExtentTest().info("3. Enabled the Enabled checkbox again.");
+
+        declaritionTextPage.clickEdit();
+        ExtentReportListener.getExtentTest().info("4. Clicked Edit, dialog opened.");
+
+        declaritionTextPage.clickCancel();
+        ExtentReportListener.getExtentTest().info("5. Clicked Cancel, dialog closed.");
+
+        declaritionTextPage.clickEdit();
+        ExtentReportListener.getExtentTest().info("6. Clicked Edit again.");
+
+        declaritionTextPage.changeDeclarationText("QA NFR test updated");
+        ExtentReportListener.getExtentTest().info("7. Changed the declaration text.");
+
+        declaritionTextPage.clickSave();
+        ExtentReportListener.getExtentTest().pass("8. Clicked Save. Test passed.");
 
 
     }
