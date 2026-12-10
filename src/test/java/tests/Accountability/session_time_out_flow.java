@@ -72,6 +72,26 @@ public class session_time_out_flow  {
     @Test(description = "session_time_out_flow ")
     public void session_time_out_flow_view() {
 
+        String NFW_URL = JsonDataReader.get(0,"NFW_URL");
+        String userName = JsonDataReader.get(0,"sankarUsername");
+        String password = JsonDataReader.get(0,"sankarPassword");
+        String searchHistoryHours = BrowserUtility.RandomUtils.getRandomNumber(1, 200);
+        String similarityScore = BrowserUtility.RandomUtils.getRandomNumber(1, 200);
+        String Searchhistoryhours = JsonDataReader.get(0,"Searchhistoryhours");
+        String Similarityscore = JsonDataReader.get(0,"Similarityscore");
+        String SearchhistoryhoursNegativecase = JsonDataReader.get(0,"SearchhistoryhoursNegativecase");
+        String SimilarityscoreNegativecase = JsonDataReader.get(0,"SimilarityscoreNegativecase");
+
+        driver.get(NFW_URL);
+        ExtentReportListener.getExtentTest().info("Opened NFW application URL.");
+
+        loginPage.LoginIntoApplication(userName, password);
+        ExtentReportListener.getExtentTest().info("Entered username and password.");
+
+        loginPage.clickSignIn();
+        Assert.assertTrue(generalPage.VerifyReasonsDescription());
+        ExtentReportListener.getExtentTest().info("Clicked on Sign In button.");
+
 
 
 

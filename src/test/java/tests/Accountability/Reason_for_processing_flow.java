@@ -72,6 +72,60 @@ public class Reason_for_processing_flow  {
     @Test(description = "Reason_for_processing_flow ")
     public void Reason_for_processing_flow_view() {
 
+        String NFW_URL = JsonDataReader.get(0,"NFW_URL");
+        String userName = JsonDataReader.get(0,"sankarUsername");
+        String password = JsonDataReader.get(0,"sankarPassword");
+        String searchHistoryHours = BrowserUtility.RandomUtils.getRandomNumber(1, 200);
+        String similarityScore = BrowserUtility.RandomUtils.getRandomNumber(1, 200);
+        String Searchhistoryhours = JsonDataReader.get(0,"Searchhistoryhours");
+        String Similarityscore = JsonDataReader.get(0,"Similarityscore");
+        String SearchhistoryhoursNegativecase = JsonDataReader.get(0,"SearchhistoryhoursNegativecase");
+        String SimilarityscoreNegativecase = JsonDataReader.get(0,"SimilarityscoreNegativecase");
+
+        driver.get(NFW_URL);
+        ExtentReportListener.getExtentTest().info("Opened NFW application URL.");
+
+        loginPage.LoginIntoApplication(userName, password);
+        ExtentReportListener.getExtentTest().info("Entered username and password.");
+
+        loginPage.clickSignIn();
+        Assert.assertTrue(generalPage.VerifyReasonsDescription());
+        ExtentReportListener.getExtentTest().info("Clicked on Sign In button.");
+
+        resonforprocessing.clickReasonForProcessing();
+        ExtentReportListener.getExtentTest().info("1. Clicked on Reason For Processing.");
+
+        resonforprocessing.clickEnabledCheckbox();
+        ExtentReportListener.getExtentTest().info("2. Clicked on Enabled checkbox.");
+
+        resonforprocessing.clickSearchFilter();
+        ExtentReportListener.getExtentTest().info("3. Clicked on Search Filter.");
+
+        resonforprocessing.enterSearchText("test");
+        ExtentReportListener.getExtentTest().info("4. Typed 'test'.");
+
+        resonforprocessing.clearSearchText();
+        ExtentReportListener.getExtentTest().info("5. Removed 'test'.");
+
+        resonforprocessing.enterSearchText("rest");
+        ExtentReportListener.getExtentTest().info("6. Typed 'rest'.");
+
+        resonforprocessing.clearSearchText();
+        ExtentReportListener.getExtentTest().info("7. Cleared search so all 9 rows show again.");
+
+        resonforprocessing.clickRowsPerPageDropdown();
+        resonforprocessing.closeRowsPerPageDropdown();
+        ExtentReportListener.getExtentTest().info("8. Clicked Rows per page dropdown.");
+
+        resonforprocessing.clickNextPageArrow();
+        ExtentReportListener.getExtentTest().info("9. Clicked next arrow.");
+
+        resonforprocessing.clickPreviousPageArrow();
+        ExtentReportListener.getExtentTest().info("10. Clicked previous arrow.");
+
+        resonforprocessing.clickAddNew();
+        ExtentReportListener.getExtentTest().pass("11. Clicked Add New. Test passed.");
+
 
 
 
