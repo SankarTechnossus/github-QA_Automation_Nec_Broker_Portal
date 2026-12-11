@@ -1,7 +1,7 @@
 
-# ✅ QA Automation - 
+# ✅ QA Automation  
 
-This is a Selenium TestNG automation framework, The project follows best practices like Page Object Model (POM), modular utility design, centralized driver management, and ExtentReports for reporting.
+This is a Java-based Selenium + TestNG UI automation framework, built using the Page Object Model (POM) design pattern,modular utility design, centralized driver  with ExtentReports for HTML reporting and Maven for build and execution
 
 ---
 
