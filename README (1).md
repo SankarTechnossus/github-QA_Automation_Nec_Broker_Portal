@@ -1,7 +1,7 @@
 
-# ✅ QA Automation - Insight Portal
+# ✅ QA Automation - 
 
-This is a Selenium TestNG automation framework for validating workflows on the Insight Portal, specifically focusing on **Adobe eSign**, **Export Control**, and **Forms Management** modules. The project follows best practices like Page Object Model (POM), modular utility design, centralized driver management, and ExtentReports for reporting.
+This is a Selenium TestNG automation framework, The project follows best practices like Page Object Model (POM), modular utility design, centralized driver management, and ExtentReports for reporting.
 
 ---
 
